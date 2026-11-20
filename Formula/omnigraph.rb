@@ -12,19 +12,19 @@ class Omnigraph < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.15.0/omnigraph-macos-arm64.tar.gz"
-      sha256 "c783dc9d0e3660b74a9c2e6c5591bf1e4df9a763ce322958526c0872e9ca1aec"
+      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.16.0/omnigraph-macos-arm64.tar.gz"
+      sha256 "f398bbfd1c00d0229bf6c8ca50a33d8245e9ae050ca55e11f355db7fca4941e8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.15.0/omnigraph-linux-x86_64.tar.gz"
-      sha256 "d7312ce49abca47a6bb47956b6987d32f650fa91678be1abd10e02824937bb15"
+      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.16.0/omnigraph-linux-x86_64.tar.gz"
+      sha256 "9b080f761e3d0ec7679a5cb60d479ba2e8982bf9797420a2b75ce99c2b029779"
     end
     on_arm do
-      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.15.0/omnigraph-linux-arm64.tar.gz"
-      sha256 "fa1082636bb3927d61dcf9d22bb4e08eb0fb446d08e746738869e40c363b4755"
+      url "https://github.com/ModernRelay/omnigraph/releases/download/v0.16.0/omnigraph-linux-arm64.tar.gz"
+      sha256 "98030e3bdb8843765a556fddcf926904bade4cfaa3e3affd324fcd9e99990651"
     end
   end
 
